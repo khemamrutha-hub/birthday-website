@@ -1,0 +1,19 @@
+body{
+background-image: url("https://media.istockphoto.com/id/109215604/vector/panda-in-the-bamboo-forest.jpg?s=612x612&w=0&k=20&c=v7qayrhbBxGSsLpsnYQWbnkzxPdDhSTN9San3MLgpok=");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+transition: background-image 0.6s ease;
+font-family: Arial;
+height: 100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.container{
+background: rgba(255,255,255,0.8);
+padding:40px;
+border-radius:20px;
+text-align:center;
+}
